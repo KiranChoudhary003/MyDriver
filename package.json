@@ -1,0 +1,26 @@
+{
+  "name": "mydriver-pwa",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-navigation/native": "7.1.18",
+    "axios": "1.12.2",
+    "firebase": "^10.14.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native-confirmation-code-field": "8.0.1",
+    "react-native-vector-icons": "10.3.0",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.3.5",
+    "vite-plugin-pwa": "^1.0.0"
+  }
+}
